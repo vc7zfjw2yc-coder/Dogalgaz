@@ -1,0 +1,19 @@
+Doğalgaz Takip - PC (Windows)
+Tasarım: Ali Kıyak
+
+KURULUM
+1. Zip dosyasını sağ tıklayıp "Tümünü ayıkla" deyin (örneğin Belgeler\Dogalgaz Takip klasörüne).
+2. Klasördeki DogalgazTakip.exe'yi çalıştırın.
+   Windows "Bilgisayarınız korundu" derse: "Ek bilgi" > "Yine de çalıştır".
+3. Kolay açmak için: DogalgazTakip.exe'ye sağ tıklayın > "Başlat'a sabitle" ya da "Masaüstüne kısayol oluştur".
+
+ÖNEMLİ
+- "app" klasörünü ve .dll dosyalarını silmeyin, exe ile aynı klasörde kalmalı.
+- Kayıtlarınız bilgisayarda şu klasörde saklanır: %LOCALAPPDATA%\DogalgazTakip
+  Uygulamanın yeni sürümünü başka bir klasöre çıkarsanız bile kayıtlarınız kalır.
+- Telefondaki kayıtları buraya taşımak için: telefonda profil düğmesi > ayarlar > "Yedek"i kopyalayın,
+  PC'de aynı yere yapıştırıp "Yedekten yükle"ye basın.
+- Uygulama Windows 10 ve 11'de hazır gelen "Microsoft Edge WebView2" bileşeniyle çalışır.
+  Açılmazsa çıkan uyarıdaki sayfadan bu bileşeni kurun.
+
+Fatura türleri: Doğalgaz, Elektrik, Su, İnternet, GSM.

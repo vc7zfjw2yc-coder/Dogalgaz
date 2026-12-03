@@ -1,0 +1,37 @@
+name: PC exe
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["index.html", "pc/**", ".github/workflows/pc.yml"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Derle
+        run: dotnet publish pc/DogalgazTakip.csproj -c Release -o out
+      - name: Paketle
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory out/app -Force | Out-Null
+          Copy-Item index.html, manifest.webmanifest, sw.js out/app/
+          Copy-Item icons out/app/icons -Recurse
+          Copy-Item pc/OKU-BENI.txt out/
+          Get-ChildItem out -Recurse | Select-Object FullName, Length
+          Compress-Archive -Path out/* -DestinationPath Dogalgaz-Takip-PC.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dogalgaz-Takip-PC
+          path: Dogalgaz-Takip-PC.zip
+      - name: Surum sayfasina koy
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view pc *> $null
+          if ($LASTEXITCODE -eq 0) { gh release upload pc Dogalgaz-Takip-PC.zip --clobber }
+          else { gh release create pc Dogalgaz-Takip-PC.zip --title "Doğalgaz Takip - PC (Windows)" --notes "Zip'i indir, bir klasöre çıkar, DogalgazTakip.exe'yi çalıştır. Tasarım: Ali Kıyak" }
+          exit $LASTEXITCODE
