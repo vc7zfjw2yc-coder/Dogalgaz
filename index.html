@@ -618,7 +618,7 @@ function ahRender(){
  h+=`<div class="s" style="margin:4px 2px 12px">Ana ekranda görünecek simge, Görünüm panelindeki <b>Ana ekran simgesi</b> seçimine göre belirlenir. Önce simgeyi seç, sonra ekle.</div><button class="btn o" id="ahg">Görünüm panelini aç</button>`;
  $("ahc0").innerHTML=h}
 $("ahb").onclick=()=>{ahRender();$("gv").style.display="none";$("ah").style.display="block"};
-if(nativeApp||standalone())$("ahb").style.display="none";
+if(nativeApp||standalone()||/FaturalarApp/.test(navigator.userAgent))$("ahb").style.display="none";
 $("ah").onclick=async e=>{const b=e.target.closest("button");if(!b)return;
  if(b.id==="ahx"){$("ah").style.display="none";return}
  if(b.id==="ahg"){$("ah").style.display="none";$("th").click();return}
