@@ -1,6 +1,6 @@
 # Doğalgaz Takip - GitHub Pages (tarayıcı uygulaması)
 
-Tasarım: Ali Kıyak
+Yönetici: Ali Kıyak
 
 ## Kurulum (bir kez, ~5 dk, ücretsiz)
 1. github.com'da **New repository** > adı `dogalgaz` > **Public** > Create.

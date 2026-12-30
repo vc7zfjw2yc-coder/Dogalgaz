@@ -33,5 +33,5 @@ jobs:
         run: |
           gh release view pc *> $null
           if ($LASTEXITCODE -eq 0) { gh release upload pc Dogalgaz-Takip-PC.zip --clobber }
-          else { gh release create pc Dogalgaz-Takip-PC.zip --title "Doğalgaz Takip - PC (Windows)" --notes "Zip'i indir, bir klasöre çıkar, DogalgazTakip.exe'yi çalıştır. Tasarım: Ali Kıyak" }
+          else { gh release create pc Dogalgaz-Takip-PC.zip --title "Doğalgaz Takip - PC (Windows)" --notes "Zip'i indir, bir klasöre çıkar, DogalgazTakip.exe'yi çalıştır. Yönetici: Ali Kıyak" }
           exit $LASTEXITCODE

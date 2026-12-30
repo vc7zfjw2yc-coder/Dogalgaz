@@ -1,5 +1,5 @@
 Doğalgaz Takip - PC (Windows)
-Tasarım: Ali Kıyak
+Yönetici: Ali Kıyak
 
 KURULUM
 1. Zip dosyasını sağ tıklayıp "Tümünü ayıkla" deyin (örneğin Belgeler\Dogalgaz Takip klasörüne).
